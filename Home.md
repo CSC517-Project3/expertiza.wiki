@@ -13,5 +13,5 @@ We added 'when action destroy is accessed' returns nil because access is only ch
 
 'when there is one answer tag for given user_id, assignment_id, questionnaire_id'
 
-'when there are no answer tag for given user_id, assignment_id, questionnaire_id'
+'when there are no answer tag for given random user_id, assignment_id, questionnaire_id'
 
