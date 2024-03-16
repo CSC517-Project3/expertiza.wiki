@@ -15,3 +15,8 @@ We added 'when action destroy is accessed' returns nil because access is only ch
 
 'when there are no answer tag for given random user_id, assignment_id, questionnaire_id'
 
+"when assignment_id and questionnaire_id are not provided"
+
+We checked for when there is no answer tag for given ids - student, assignment, questionnaire, and all --> created student2 for this scenario
+
+
